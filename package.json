@@ -1,0 +1,17 @@
+{
+  "name": "nexus",
+  "version": "0.1.0",
+  "description": "Nexus — a self-hosted Jira-style project tracker for mixed dev / non-dev teams",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "reset-data": "node server/scripts/reset.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
